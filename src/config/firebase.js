@@ -4,13 +4,12 @@ import { createUserWithEmailAndPassword, getAuth, sendPasswordResetEmail, signIn
 import { collection, doc, getDocs, getFirestore, query, setDoc, where } from 'firebase/firestore'
 import { toast } from "react-toastify";
 const firebaseConfig = {
-  apiKey: "AIzaSyC9kvwkBiqfJew_43LZNdIiQPo3W2ZzWtc",
-  authDomain: "chat-app-final-4741f.firebaseapp.com",
-  projectId: "chat-app-final-4741f",
-  storageBucket: "chat-app-final-4741f.firebasestorage.app",
-  messagingSenderId: "336920075973",
-  appId: "1:336920075973:web:a1dfd760245f443c4bdaac",
-  measurementId: "G-JNLRLWVFG1"
+  apiKey: "AIzaSyCZnjgvQrUUYG3Jmoh1jmDAZD6Qjqjw2zQ",
+  authDomain: "final-chat-app-553a6.firebaseapp.com",
+  projectId: "final-chat-app-553a6",
+  storageBucket: "final-chat-app-553a6.firebasestorage.app",
+  messagingSenderId: "191402140046",
+  appId: "1:191402140046:web:5e390c22a9a774ec22c4df"
 };
 
 const app = initializeApp(firebaseConfig)
